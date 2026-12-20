@@ -16,7 +16,7 @@
 const DEFAULT_SETTINGS = {
   vaultName:       'Notes',
   folderPath:      '02. Meeting Notes',
-  emailFolderPath: '04. Email Notes',
+  emailFolderPath: 'TaskNotes/Tasks',
   internalDomain:  'example.com',
   copyToClipboard: true,
   includeExternal: false,
