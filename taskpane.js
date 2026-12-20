@@ -553,7 +553,7 @@ async function extractEmailDetails() {
 
   const noteLines = [
     '---',
-    'tags: email',
+    'tags: task',
     `date: ${meetingDate.full}`,
     'type: outlook-email',
     `from: "${fromLine.replace(/"/g, '\\"')}"`,
